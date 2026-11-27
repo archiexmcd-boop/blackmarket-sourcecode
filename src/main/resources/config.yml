@@ -1,0 +1,40 @@
+afk:
+  time: 60                       # seconds in the zone before a reward
+  reward:
+    type: command                # "item" or "command"
+    command: "give %player% minecraft:diamond 1"
+
+blackmarket:
+  interval-minutes: 60           # how often it spawns
+  duration-minutes: 15           # how long it stays
+  max-uses: 5                    # uses per trade before it sells out
+  name: "&6&lBlack Market Dealer"
+  profession: cleric             # villager outfit (cleric, librarian, weaponsmith...)
+  broadcast: true
+
+tab:
+  enabled: true                  # hearts + ping in tab list, hearts below nametag
+  update-ticks: 20
+  use-nicknames: true            # show nicknames from your nick plugin in the tab list
+
+chat-cooldown:
+  enabled: true
+  seconds: 1.5                   # bypass with permission afkmarket.chat.bypass
+
+chat:
+  enabled: true
+  use-nicknames: true            # show nicknames from your nick plugin (EssentialsX, CMI...)
+  # Placeholders: <prefix> <name> <suffix> <message>   (MiniMessage formatting)
+  format: "<prefix><name><suffix> <dark_gray>\u00BB</dark_gray> <message>"
+  default-name-color: "white"
+  default-message-color: "gray"
+  # LuckPerms meta overrides per rank/user:  /lp group vip meta set name-color #ffd700
+  #                                          /lp group vip meta set chat-color white
+  click-command: "/msg <player> "
+  hover:
+    - "<gradient:#ffd700:#ff8c00><bold><player></bold></gradient>"
+    - "<dark_gray>\u258F</dark_gray> <gray>Rank: <white><group>"
+    - "<dark_gray>\u258F</dark_gray> <gray>Ping: <white><ping>ms"
+    - "<dark_gray>\u258F</dark_gray> <gray>Health: <red><hearts>\u2764"
+    - ""
+    - "<yellow>Click to send a message"

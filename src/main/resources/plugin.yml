@@ -1,0 +1,27 @@
+name: AfkMarket
+version: 1.0.0
+main: dev.afkmarket.AfkMarketPlugin
+api-version: '1.21'
+softdepend: [LuckPerms]
+description: AFK reward zone, Black Market villager, and hearts/ping in tab.
+commands:
+  afkmarket:
+    description: Reload the AfkMarket config
+    usage: /afkmarket reload
+    permission: afkmarket.admin
+  afk:
+    description: Manage the AFK zone
+    usage: /afk <wand|setarea|setreward|settime|info>
+    permission: afkmarket.admin
+  blackmarket:
+    description: Manage the Black Market
+    usage: /blackmarket <wand|setarea|spawn|despawn|trades|info>
+    permission: afkmarket.admin
+permissions:
+  afkmarket.admin:
+    default: op
+  afkmarket.chat.bypass:
+    default: false
+  afkmarket.chat.color:
+    description: Use &-color codes and &#hex in chat
+    default: false
